@@ -1,5 +1,6 @@
 package org.jcr.entidades;
 
+import lombok.Getter;
 import java.io.Serializable;
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -7,6 +8,7 @@ import java.util.Collections;
 import java.util.List;
 import java.util.Objects;
 
+@Getter
 public class HistoriaClinica implements Serializable {
     private final String numeroHistoria;
     private final Paciente paciente;
@@ -23,18 +25,6 @@ public class HistoriaClinica implements Serializable {
 
     private String generarNumeroHistoria() {
         return "HC-" + paciente.getDni() + "-" + fechaCreacion.getYear();
-    }
-
-    public String getNumeroHistoria() {
-        return numeroHistoria;
-    }
-
-    public Paciente getPaciente() {
-        return paciente;
-    }
-
-    public LocalDateTime getFechaCreacion() {
-        return fechaCreacion;
     }
 
     public void agregarDiagnostico(String diagnostico) {
@@ -55,18 +45,6 @@ public class HistoriaClinica implements Serializable {
         }
     }
 
-    public List<String> getDiagnosticos() {
-        return Collections.unmodifiableList(diagnosticos);
-    }
-
-    public List<String> getTratamientos() {
-        return Collections.unmodifiableList(tratamientos);
-    }
-
-    public List<String> getAlergias() {
-        return Collections.unmodifiableList(alergias);
-    }
-
     @Override
     public String toString() {
         return "HistoriaClinica{" +
@@ -76,3 +54,4 @@ public class HistoriaClinica implements Serializable {
                 '}';
     }
 }
+

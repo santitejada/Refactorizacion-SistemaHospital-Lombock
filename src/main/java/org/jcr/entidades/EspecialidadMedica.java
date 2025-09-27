@@ -1,6 +1,8 @@
 package org.jcr.entidades;
 
+import lombok.Getter;
 
+@Getter
 public enum EspecialidadMedica {
     CARDIOLOGIA("Cardiología"),
     NEUROLOGIA("Neurología"),
@@ -20,8 +22,5 @@ public enum EspecialidadMedica {
     EspecialidadMedica(String descripcion) {
         this.descripcion = descripcion;
     }
-
-    public String getDescripcion() {
-        return descripcion;
-    }
 }
+

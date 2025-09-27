@@ -1,4 +1,8 @@
 package org.jcr.entidades;
+
+import lombok.Getter;
+
+@Getter
 public enum TipoSangre {
     A_POSITIVO("A+"),
     A_NEGATIVO("A-"),
@@ -14,8 +18,5 @@ public enum TipoSangre {
     TipoSangre(String descripcion) {
         this.descripcion = descripcion;
     }
-
-    public String getDescripcion() {
-        return descripcion;
-    }
 }
+

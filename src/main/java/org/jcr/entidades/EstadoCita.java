@@ -1,5 +1,8 @@
 package org.jcr.entidades;
 
+import lombok.Getter;
+
+@Getter
 public enum EstadoCita {
     PROGRAMADA("Programada"),
     EN_CURSO("En Curso"),
@@ -11,9 +14,5 @@ public enum EstadoCita {
 
     EstadoCita(String descripcion) {
         this.descripcion = descripcion;
-    }
-
-    public String getDescripcion() {
-        return descripcion;
     }
 }
